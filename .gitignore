@@ -1,3 +1,10 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Example folder using LFS
+Content/LearningKit_Games/** filter=lfs diff=lfs merge=lfs -text
+
+
 # Visual Studio 2015 user specific files
 .vs/
 
